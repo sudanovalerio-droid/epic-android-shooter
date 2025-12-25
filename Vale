@@ -1,0 +1,12 @@
+epic-android-shooter/
+├── config.xml
+├── package.json
+└── www/
+    ├── index.html
+    ├── style.css
+    ├── game.js
+    └── assets/
+        ├── player.png
+        ├── enemy.png
+        ├── boss.png
+        └── shoot.mp3
